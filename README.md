@@ -42,7 +42,7 @@ Grab the prebuilt browser extension archives from the [GitHub Releases](https://
 - **Animated GIF89a & Video Timelines:** Scrub, trim In/Out ranges, adjust frame delays, reverse, boomerang, or export lossless/adaptive 255-color GIFs, MP4, and WebM clips.
 - **Custom Themes & Seasonal Studio Decorations:** Switch Light and Dark modes, built-in or custom brand palettes, Google Fonts, corner geometry, and optional seasonal Studio themes (Christmas, New Year's, Spring Sakura, and Halloween) with calendar Auto mode, Off toggle, and 1-click preview buttons in Settings -> 01 · Appearance.
 
-![DOM CSS X-Ray & Design Tokens](./assets/store/screenshot-02-design-system.png)
+![DOM CSS X-Ray & Design Tokens](./assets/store/screenshot-03-design-system.png)
 
 ### 3. Frontend QA Inspectors (`Alt+1` - `Alt+0`)
 - **Presentation Framing (`Alt+1`)** & **Chroma Background Removal (`Alt+2`)**
@@ -62,6 +62,8 @@ Grab the prebuilt browser extension archives from the [GitHub Releases](https://
 
 ### 5. Local MCP Server for AI Coding Agents (`embershot-mcp`)
 Connect **Claude Code**, **Cursor**, **Windsurf**, **Antigravity**, or **VS Code** directly to your browser over `127.0.0.1` with zero cloud relay. Enable **Local MCP** in **Settings -> 06 · Integrations**, copy your generated `emb_local_...` token or editor snippet, and click **Send to AI Agent** on any capture (Private Vault items stay excluded, PII redactions burn into staged images, and queued items can be reviewed or removed individually in Settings).
+
+![Local MCP Server & All-in-One Studio](./assets/store/screenshot-02-local-mcp.png)
 
 ```bash
 claude mcp add embershot -e EMBERSHOT_MCP_TOKEN=YOUR_TOKEN -e EMBERSHOT_MCP_PORT=49381 -- npx -y embershot-mcp
