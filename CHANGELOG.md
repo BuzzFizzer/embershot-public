@@ -2,6 +2,19 @@
 
 All notable user-facing features, improvements, and bug fixes across Embershot releases.
 
+## v2.3.1 (2026-12-14)
+
+> New store screenshots show how to mark up a capture, compare designs and share a redacted image with a coding assistant.
+
+### ✨ Features
+- The store gallery now includes an example of sharing a screenshot through Local MCP.
+
+### 🛠️ Improvements & Changes
+- Rewrote the extension summary in all nine languages to explain what you can do in the browser.
+
+### 🐛 Bug Fixes
+- Corrected the store description to explain how to turn a video clip into a GIF.
+
 ## v2.3.0 (2026-12-07)
 
 > Non-destructive Region Patch image merging, Compare Save to Studio, and Hybrid SVG & Vault patch storage.

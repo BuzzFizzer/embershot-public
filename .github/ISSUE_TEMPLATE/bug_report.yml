@@ -8,7 +8,7 @@ body:
     attributes:
       label: Embershot & Browser Version
       description: Which Embershot version and browser (Chrome, Edge, Brave, Firefox) are you using?
-      placeholder: "Embershot v2.3.0 on Chrome 132 (Windows 11)"
+      placeholder: "Embershot v2.3.1 on Chrome 132 (Windows 11)"
     validations:
       required: true
   - type: textarea

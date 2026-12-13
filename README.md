@@ -2,7 +2,7 @@
 
 **Local-first screenshot, screen video, animated GIF, live CSS restyling, and frontend QA studio for Chrome & Firefox (Manifest V3).**
 
-> **Current Release:** `v2.3.0` · [Download Latest Release](https://github.com/BuzzFizzer/embershot-public/releases/latest) · [Privacy Policy](./PRIVACY.md) · [Release Notes](./CHANGELOG.md) · [Security Policy](./SECURITY.md) · [Report an Issue](https://github.com/BuzzFizzer/embershot-public/issues)
+> **Current Release:** `v2.3.1` · [Download Latest Release](https://github.com/BuzzFizzer/embershot-public/releases/latest) · [Privacy Policy](./PRIVACY.md) · [Release Notes](./CHANGELOG.md) · [Security Policy](./SECURITY.md) · [Report an Issue](https://github.com/BuzzFizzer/embershot-public/issues)
 
 ![Embershot Optical Studio Hero](./assets/store/screenshot-01-studio-capture.png)
 
@@ -18,8 +18,8 @@ Embershot captures viewports, stitched full pages (including nested dashboard sc
 
 Grab the prebuilt browser extension archives from the [GitHub Releases](https://github.com/BuzzFizzer/embershot-public/releases/latest) page:
 
-- **Chromium (Chrome / Edge / Brave / Arc / Vivaldi — Manifest V3):** Download `embershot-2.3.0-chromium.zip`, extract the archive, open `chrome://extensions` (or your browser's extensions page), turn on **Developer mode**, and click **Load unpacked** on the extracted directory.
-- **Firefox:** Download `embershot-2.3.0-firefox.zip`. Standard Firefox blocks permanent installs of unsigned `.zip` packages; extract and load it temporarily from `about:debugging#/runtime/this-firefox` (**Load Temporary Add-on...** -> `manifest.json`), or install the signed listing from Firefox Add-ons (AMO).
+- **Chromium (Chrome / Edge / Brave / Arc / Vivaldi — Manifest V3):** Download `embershot-2.3.1-chromium.zip`, extract the archive, open `chrome://extensions` (or your browser's extensions page), turn on **Developer mode**, and click **Load unpacked** on the extracted directory.
+- **Firefox:** Download `embershot-2.3.1-firefox.zip`. Standard Firefox blocks permanent installs of unsigned `.zip` packages; extract and load it temporarily from `about:debugging#/runtime/this-firefox` (**Load Temporary Add-on...** -> `manifest.json`), or install the signed listing from Firefox Add-ons (AMO).
 - **Checksums:** Every release includes `SHA256SUMS.txt` so you can verify archive integrity locally before loading.
 
 ---
