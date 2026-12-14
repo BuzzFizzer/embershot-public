@@ -4,15 +4,21 @@ All notable user-facing features, improvements, and bug fixes across Embershot r
 
 ## v2.3.1 (2026-12-14)
 
-> New store screenshots show how to mark up a capture, compare designs and share a redacted image with a coding assistant.
+> Toggle seasonal effects in Studio, compare Pro plans and see which daily export limit you reached.
 
 ### ✨ Features
+- Use the sparkles button next to Hide bottom controls to turn seasonal effects on or off. Choose a theme or follow the calendar in Settings > Appearance.
 - The store gallery now includes an example of sharing a screenshot through Local MCP.
 
 ### 🛠️ Improvements & Changes
+- Christmas, New Year, Sakura and Halloween have new illustrated stickers and animated backdrops. Click a sticker or brush the zoom bar to see it react. Decorations stay out of exports and respect reduced motion.
+- The Pro dialog puts the seven-day free trial beside a sample capture. Monthly is selected by default. Choose a plan, then click Buy to open checkout.
+- Compare Free and Pro in four expandable groups with icons and feature counts. The dialog resizes as you open and close sections and keeps your plan selected.
+- See how much time is left in your trial. If you already have Pro, the dialog opens with your license and billing controls. Expand View plans to see other options.
 - Rewrote the extension summary in all nine languages to explain what you can do in the browser.
 
 ### 🐛 Bug Fixes
+- Studio and the converter now distinguish the daily batch limit from the Pro export limit and show when the allowance resets.
 - Corrected the store description to explain how to turn a video clip into a GIF.
 
 ## v2.3.0 (2026-12-07)
