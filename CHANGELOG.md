@@ -16,10 +16,14 @@ All notable user-facing features, improvements, and bug fixes across Embershot r
 - Compare Free and Pro in four expandable groups with icons and feature counts. The dialog resizes as you open and close sections and keeps your plan selected.
 - See how much time is left in your trial. If you already have Pro, the dialog opens with your license and billing controls. Expand View plans to see other options.
 - Rewrote the extension summary in all nine languages to explain what you can do in the browser.
+- Added transitions to context menus, dropdowns, settings categories, Studio subbars, the Optical Buffer toggle, GIF frame previews, stacked notifications, capture toasts, and guided tour scrims, plus RTL slide direction and Firefox slider hover parity.
+- Auto-collapsed the left Optical Buffer rail below 1400px with automatic restore on wider windows, deepened Firefox modal scrims, added dark iframe scrollbars in Chrome's Responsive Viewport Stage, and tightened empty workspace, converter, tour, and inspector labels across all nine languages.
 
 ### 🐛 Bug Fixes
 - Studio and the converter now distinguish the daily batch limit from the Pro export limit and show when the allowance resets.
 - Corrected the store description to explain how to turn a video clip into a GIF.
+- Fixed clipped Pro preview CTAs, Compare split slider collisions, Arabic RTL favorite star overlap on popup thumbnails, stale video capture dimensions in Studio, and truncated Tech Stack, Assets, Elevation Shadow, and Theme Popover labels.
+- Fixed empty Design System grid percentages, dangling font-weight dividers, unrounded or escaped Firefox Live CSS readouts, duplicate Tech Stack counts, and a German Color Picker header typo.
 
 ## v2.3.0 (2026-12-07)
 
