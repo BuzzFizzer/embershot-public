@@ -15,7 +15,7 @@ All notable user-facing features, improvements, and bug fixes across Embershot r
 ### 🐛 Bug Fixes
 - Auto-Shield checks every line for custom patterns and includes those matches in the count.
 - You can move older captures into the Vault and include them in ZIP exports, even past the first 25 items.
-- Tech Stack ignores Embershot overlays and checks the page generator before reporting Astro or Shopware.
+- Deep Scan works in Firefox. Tech Stack ignores Embershot overlays and checks the page generator before reporting Astro or Shopware.
 - The MCP connection badge updates when the local hub disconnects or reconnects.
 - Demo samples now check for space before loading. When the buffer fills up, unstarred samples go first.
 - If your browser saves WebP or PNG instead of AVIF, ZIP filenames and export notices show the saved format.
