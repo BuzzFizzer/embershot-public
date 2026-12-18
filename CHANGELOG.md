@@ -2,6 +2,28 @@
 
 All notable user-facing features, improvements, and bug fixes across Embershot releases.
 
+## v2.3.2 (2026-12-21)
+
+> Long pages stay intact, demo samples respect buffer limits and export filenames match the saved format.
+
+### ✨ Features
+- Pages taller than 16,384 pixels now scale down to fit the image, including the bottom of the page.
+
+### 🛠️ Improvements & Changes
+- Full-page capture uses less memory by decoding one screenshot at a time during stitching.
+
+### 🐛 Bug Fixes
+- Auto-Shield checks every line for custom patterns and includes those matches in the count.
+- You can move older captures into the Vault and include them in ZIP exports, even past the first 25 items.
+- Tech Stack ignores Embershot overlays and checks the page generator before reporting Astro or Shopware.
+- The MCP connection badge updates when the local hub disconnects or reconnects.
+- Demo samples now check for space before loading. When the buffer fills up, unstarred samples go first.
+- If your browser saves WebP or PNG instead of AVIF, ZIP filenames and export notices show the saved format.
+- Adding or duplicating a step after erasing a marker gives it a new number.
+- The popup fits all nine languages. The capture count and low-space warning now share the footer.
+- Sticky tabs in scrolling panes stay with their section. Tall sidebars appear once instead of repeating down the screenshot.
+- Floating controls near the bottom of the first screen no longer cover article text when you freeze fixed elements.
+
 ## v2.3.1 (2026-12-14)
 
 > Toggle seasonal effects in Studio, compare Pro plans and see which daily export limit you reached.
