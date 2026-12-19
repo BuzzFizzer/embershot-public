@@ -25,7 +25,7 @@ All notable user-facing features, improvements, and bug fixes across Embershot r
 - If your browser saves WebP or PNG instead of AVIF, ZIP filenames and export notices show the saved format.
 - Adding or duplicating a step after erasing a marker gives it a new number.
 - The popup fits all nine languages. The capture count and low-space warning now share the footer.
-- Sticky tabs in scrolling panes stay with their section. Tall sidebars appear once instead of repeating down the screenshot.
+- Sticky tabs in scrolling panes stay with their section. With Lock Fixed on, dashboard headers and tall sidebars appear only once.
 - Floating controls near the bottom of the first screen no longer cover article text when you freeze fixed elements.
 
 ## v2.3.1 (2026-12-14)
