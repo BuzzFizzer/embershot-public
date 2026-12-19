@@ -7,12 +7,16 @@ All notable user-facing features, improvements, and bug fixes across Embershot r
 > Long pages stay intact, demo samples respect buffer limits and export filenames match the saved format.
 
 ### ✨ Features
+- Capture the last train to Ember Bay in the Pro dialog. Scrub through the scene and develop a print.
 - Pages taller than 16,384 pixels now scale down to fit the image, including the bottom of the page.
 
 ### 🛠️ Improvements & Changes
+- Use the side rails to switch Settings sections or browse release notes by version. Storage has a new layout, and dialog controls fit more languages.
 - Full-page capture uses less memory by decoding one screenshot at a time during stitching.
 
 ### 🐛 Bug Fixes
+- Inspector tools keep their width as you switch. The short fade respects reduced motion.
+- If an image preview needs site access, you can load it directly in Page Images without opening a new capture.
 - Auto-Shield checks every line for custom patterns and includes those matches in the count.
 - You can move older captures into the Vault and include them in ZIP exports, even past the first 25 items.
 - Deep Scan works in Firefox. Tech Stack ignores Embershot overlays and checks the page generator before reporting Astro or Shopware.
